@@ -21,12 +21,15 @@ The java clases are as follos which  has get inputs:
 9. Formatter
 
 10. Timer
+
 11.TreeMap
 
-
 12. Stack
+
 13. Linkedlist:
-Here the detail  of some clases which above 
+
+Here the detail  of some clases which above
+ 
 1.ArrrayDeque:
         The java.util.ArrayDeque class provides resizable-array and implements the Deque 
 
